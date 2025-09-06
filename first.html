@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hack copy-paste</title>
+</head>
+<body>
+  <h1>pls don't copy its</h1>
+</body>
+<script>
+  let user = prompt("enter your name");
+  alert("hello " + user);
+  document.addEventListener('copy' , function(event){
+    event.clipboardData.setData('text/plain' , user);
+    event.preventDefault();
+  });
+</script>
+</html>
